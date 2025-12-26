@@ -1,0 +1,4 @@
+# Migrations will be stored here
+# Run: npm run typeorm migration:generate -- -n MigrationName
+# Run: npm run typeorm migration:run
+
